@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sobre Jose Maria Belmonte - Estudiante de DAW">
+  <title>Sobre mí - Jose Maria Belmonte</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="loader-text">CARGANDO_</div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">JM<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="sobre-mi.html" class="active">Sobre mí</a></li>
+      <li><a href="proyectos.html">Proyectos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" onclick="closeMobileMenu()">Inicio</a>
+    <a href="sobre-mi.html" onclick="closeMobileMenu()">Sobre mí</a>
+    <a href="proyectos.html" onclick="closeMobileMenu()">Proyectos</a>
+    <a href="contacto.html" onclick="closeMobileMenu()">Contacto</a>
+  </div>
+
+  <main class="page-wrap">
+    <header class="page-header">
+      <p class="page-label reveal">Presentación</p>
+      <h1 class="page-title reveal">Sobre Mí</h1>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-bio reveal">
+        <p><span class="prompt">$&gt;</span> whoami</p>
+        <p>Soy <span class="hl-green">estudiante de DAW</span> (Desarrollo de Aplicaciones Web). Estoy aprendiendo a
+          construir proyectos reales y tengo muchas ganas de crecer en el mundo del desarrollo.</p>
+        <p>Todavía tengo mucho camino por delante - y eso es exactamente lo que me motiva. Disfruto más del proceso de
+          aprender que de llegar a la meta.</p>
+        <p>Cuando no estoy estudiando, probablemente estoy rompiendo algo en local para entender cómo funciona por
+          dentro.</p>
+        <p><span class="prompt">$&gt;</span> <span class="hl-green">modo_aprendizaje --activo=siempre</span></p>
+      </div>
+      <div class="about-right reveal">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="1"></div>
+            <div class="stat-label">Año estudiando</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="100">0</div>
+            <div class="stat-label">% Curiosidad</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="0" data-suffix="+">0</div>
+            <div class="stat-label">Proyectos</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="6">0</div>
+            <div class="stat-label">Tecnologías</div>
+          </div>
+        </div>
+        <div class="skills-section">
+          <p class="skills-heading">tecnologías que estoy aprendiendo</p>
+          <div class="skills-grid">
+            <div class="skill-tag">HTML5<span class="tooltip">Fundamentos sólidos</span></div>
+            <div class="skill-tag">CSS3<span class="tooltip">Aprendiendo layouts</span></div>
+            <div class="skill-tag">JavaScript<span class="tooltip">En progreso</span></div>
+            <div class="skill-tag">PHP<span class="tooltip">Aprendiendo</span></div>
+            <div class="skill-tag">Git<span class="tooltip">Básico / En práctica</span></div>
+            <div class="skill-tag">VS Code<span class="tooltip">Herramienta principal</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/sobre-mi.js"></script>
+</body>
+
+</html>

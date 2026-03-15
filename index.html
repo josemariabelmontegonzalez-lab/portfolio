@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Jose Maria Belmonte Gonzalez - Estudiante de DAW">
+  <title>Jose Maria Belmonte - Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="loader-text">CARGANDO_</div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">JM<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="sobre-mi.html">Sobre mi</a></li>
+      <li><a href="proyectos.html">Proyectos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" onclick="closeMobileMenu()">Inicio</a>
+    <a href="sobre-mi.html" onclick="closeMobileMenu()">Sobre mi</a>
+    <a href="proyectos.html" onclick="closeMobileMenu()">Proyectos</a>
+    <a href="contacto.html" onclick="closeMobileMenu()">Contacto</a>
+  </div>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h1 class="hero-name reveal" style="transition-delay:0.1s">
+        Jose Maria
+        <span class="hl">Belmonte</span>
+      </h1>
+      <p class="hero-role reveal" style="transition-delay:0.2s">Desarrollador Web en Formacion</p>
+      <div class="typewriter-wrap reveal" style="transition-delay:0.3s" aria-live="polite"><span id="typewriter"></span>
+      </div>
+      <div class="hero-cta reveal" style="transition-delay:0.4s">
+        <a href="sobre-mi.html" class="btn btn-primary">Sobre mi</a>
+        <a href="proyectos.html" class="btn btn-secondary">Proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="index-cards">
+    <div class="index-cards-grid">
+      <a href="sobre-mi.html" class="index-card reveal">
+        <div class="card-num">_01</div>
+        <div class="card-title">Sobre mi</div>
+        <div class="card-desc">Quien soy, de donde vengo y que tecnologias estoy aprendiendo como estudiante de DAW.
+        </div>
+        <div class="card-arrow">Ver mas &rarr;</div>
+      </a>
+      <a href="proyectos.html" class="index-card reveal" style="transition-delay:0.1s">
+        <div class="card-num">_02</div>
+        <div class="card-title">Proyectos</div>
+        <div class="card-desc">Los proyectos que ire construyendo durante mi formacion. Ahora mismo en construccion.
+        </div>
+        <div class="card-arrow">Ver mas &rarr;</div>
+      </a>
+      <a href="contacto.html" class="index-card reveal" style="transition-delay:0.2s">
+        <div class="card-num">_03</div>
+        <div class="card-title">Contacto</div>
+        <div class="card-desc">Tienes algo que decirme? Aqui tienes como encontrarme.</div>
+        <div class="card-arrow">Contactar &rarr;</div>
+      </a>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
